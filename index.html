@@ -102,6 +102,9 @@ h1 .ln.l3>.mask>span{display:inline-block}
 .pcard p{margin:0;font-size:17px;line-height:1.55;color:var(--ink-soft)}
 .feat p{font-size:19px}
 .go{margin-top:auto;align-self:flex-start;font-weight:600;font-size:16px;background:var(--ink);color:var(--sand-3);padding:12px 22px;border-radius:99px}
+.project-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+.project-actions .go{margin-top:0;text-decoration:none}
+.go.secondary{background:var(--sand-3);color:#1A1A1A;border:1.5px solid #1A1A1A}
 .wip:hover{transform:none}
 .go.wip-tag{display:inline-flex;align-items:center;gap:10px;background:var(--sand-2);color:var(--ink)}
 .go.wip-tag::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--melon);animation:blink 1.4s ease-in-out infinite}
@@ -144,6 +147,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .btn.res:hover{background:var(--matcha)}
 .links a:hover{background:var(--melon);color:var(--ink)}
 .go:hover{background:var(--melon-deep)}
+.go.secondary:hover{background:var(--sand-2)}
 
 /* big name that follows the cursor */
 footer{padding-top:40px}
@@ -257,7 +261,7 @@ footer .wrap{flex-direction:column;align-items:flex-start;gap:18px}
       <p class="lede">These projects showcase my approach to solving real-world problems with data and AI.</p>
       <div class="pgrid">
 
-        <a class="pcard feat" href="https://skycargo-intelligence-dwwtork68mv8khkeg7xzzz.streamlit.app/" target="_blank" rel="noopener">
+        <div class="pcard feat">
           <div class="viz v1">
             <span class="dot" style="width:55%;aspect-ratio:1;background:var(--sand);right:-12%;top:-18%" data-speed="-0.1"></span>
             <span class="dot" style="width:24%;aspect-ratio:1;background:var(--melon);left:8%;bottom:-6%" data-speed="0.14"></span>
@@ -268,9 +272,12 @@ footer .wrap{flex-direction:column;align-items:flex-start;gap:18px}
             <h3>SkyCargo Intelligence</h3>
             <p>Linear programming optimization engine (PuLP + DuckDB) that allocates aircraft cargo and baggage across weight and delay constraints, identifying up to $6,900+ in recoverable payload revenue per flight while flagging connection riskon a flight, maximizing payload and revenue within weight, volume and balance limits.</p>
             <ul class="chips mini"><li>Python</li><li>DuckDB</li><li>PuLP</li><li>Streamlit</li></ul>
-            <span class="go">Open live app</span>
+            <div class="project-actions">
+              <a class="go" href="https://skycargo-intelligence-dwwtork68mv8khkeg7xzzz.streamlit.app/" target="_blank" rel="noopener">Open live app</a>
+              <a class="go secondary" href="https://github.com/chloe-wanjiru/skycargo-intelligence" target="_blank" rel="noopener">View code on GitHub</a>
+            </div>
           </div>
-        </a>
+        </div>
 
         <div class="pcard wip next">
           <div class="body">
